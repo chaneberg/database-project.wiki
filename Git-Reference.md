@@ -17,9 +17,9 @@ Deal with changes to master made while your branch is different from master:
 git commit -m "commit message"
 git fetch
 git merge origin/master
-<font color="gray">(fix conflicts)
-git add -A
-git commit -m "commit message"</font>
+    (fix conflicts)
+    git add -A
+    git commit -m "commit message"
 git push</pre>
 
 ##Inspection Commands
