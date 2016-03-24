@@ -2,7 +2,7 @@
 Start work when stuff has been done by other people since you last stopped work and your branch is an ancestor of dev:
 
 <pre>git fetch
-git rebase oigin/dev
+git rebase oigin/master
 git push</pre>
 
 Commit changes:
@@ -16,7 +16,7 @@ Deal with changes to dev made while your branch is different from dev:
 <pre>git add -A
 git commit -m "commit message"
 git fetch
-git merge origin/dev
+git merge origin/master
 <font color="gray">(fix conflicts)
 git add -A
 git commit -m "commit message"</font>
@@ -24,51 +24,51 @@ git push</pre>
 
 ##Inspection Commands
 
-`git status`
+<pre>git status</pre>
 
 <pre>git log --pretty=format:'%w(70,0,10)%Cred%d %Cgreen%an %Creset%s' --graph --all -10 --date-order</pre>
 
-`git branch -a`
+<pre>git branch -a</pre>
 
 ##Resetting
 Clone:
 
-`git clone https://github.com/owner-name/project-name.git`
+<pre>git clone https://github.com/owner-name/project-name.git</pre>
 
-Move current branch pointer straight to dev (will delete any unmerged changes on current branch):
+Move current branch pointer straight to master (will delete any unmerged changes on current branch):
 
-<pre>git reset --hard origin/dev
+<pre>git reset --hard origin/master
 git push -f</pre>
 
 Delete a branch locally and on origin:
 
-`git branch -d branch-name
-git push origin :branch-name`
+<pre>git branch -d branch-name
+git push origin :branch-name</pre>
 
 Create a branch and set up remote tracking:
 
-git checkout -b branch-name
-git push -u origin branch-name
+<pre>git checkout -b branch-name
+git push -u origin branch-name</pre>
 
 Set up remote tracking on existing branch:
 
-git branch -u origin/branch-name branch-name
+<pre>git branch -u origin/branch-name branch-name</pre>
 
 Get out of detatched head state after changing a file
 
-git checkout -f branch-name
+<pre>git checkout -f branch-name</pre>
 
 Checkout a branch that exists on origin, but not locally
 
-git fetch
+<pre>git fetch
 git checkout origin/branch-name
 git checkout -b branch-name
-git branch -u origin/branch-name branch-name
+git branch -u origin/branch-name branch-name</pre>
 
-Recipes
+##Recipes
 Do something bracketed in a new branch:
 
-git add -A
+<pre>git add -A
 git commit -m "some message"
 git push
 git checkout origin/dev
@@ -78,14 +78,14 @@ git push -u origin new-branch
 git add -A
 git commit -m "some message"
 git push
-git checkout old-branch
+git checkout old-branch</pre>
 
-Configuration
+##Configuration
 Setup username and password storage (for Git Bash; it is already set up in Git Shell):
 
-git config --global credential.helper wincred
-git push
+<pre>git config --global credential.helper wincred
+git push</pre>
 
 If git push gives you a long message starting with warning: push.default is unset:
 
-git config --global push.default simple
+<pre>git config --global push.default simple</pre>
