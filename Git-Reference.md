@@ -1,5 +1,5 @@
 ##Common Actions
-Start work when stuff has been done by other people since you last stopped work and your branch is an ancestor of dev:
+Start work when stuff has been done by other people since you last stopped work and your branch is an ancestor of master:
 
 <pre>git fetch
 git rebase oigin/master
@@ -11,7 +11,7 @@ Commit changes:
 git commit -m "commit message"
 git push</pre>
 
-Deal with changes to dev made while your branch is different from dev:
+Deal with changes to master made while your branch is different from master:
 
 <pre>git add -A
 git commit -m "commit message"
@@ -71,7 +71,7 @@ Do something bracketed in a new branch:
 <pre>git add -A
 git commit -m "some message"
 git push
-git checkout origin/dev
+git checkout origin/master
 git checkout -b new-branch
 git push -u origin new-branch
 (do work)
