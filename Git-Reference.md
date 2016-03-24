@@ -26,7 +26,7 @@ git push</pre>
 
 `git status`
 
-`git log --pretty=format:'%w(70,0,10)%Cred%d %Cgreen%an %Creset%s' --graph --all -10 --date-order`
+<pre>git log --pretty=format:'%w(70,0,10)%Cred%d %Cgreen%an %Creset%s' --graph --all -10 --date-order</pre>
 
 `git branch -a`
 
