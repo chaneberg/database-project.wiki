@@ -92,7 +92,7 @@ git checkout branch-to-reset
 git rebase origin/branch-to-reset
 git reset --hard HEAD^
 git push -f
-git checkout branch-you-were-on</pre>
+git checkout old-branch</pre>
 
 ##Configuration
 Setup username and password storage (for Git Bash; it is already set up in Git Shell):
