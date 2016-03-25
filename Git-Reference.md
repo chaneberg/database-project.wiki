@@ -40,6 +40,11 @@ Move current branch pointer straight to master (will delete any unmerged changes
 <pre>git reset --hard origin/master
 git push -f</pre>
 
+Undo a commit:
+
+<pre>git reset --hard HEAD^
+git push -f</pre>
+
 Delete a branch locally and on origin:
 
 <pre>git branch -d branch-name
@@ -79,6 +84,15 @@ git add -A
 git commit -m "some message"
 git push
 git checkout old-branch</pre>
+
+Undo a commit in another branch:
+
+<pre>git fetch
+git checkout branch-to-reset
+git rebase origin/branch-to-reset
+git reset --hard HEAD^
+git push -f
+git checkout branch-you-were-on</pre>
 
 ##Configuration
 Setup username and password storage (for Git Bash; it is already set up in Git Shell):
